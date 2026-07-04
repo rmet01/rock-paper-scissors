@@ -52,6 +52,8 @@ function playGame(){
 
     }
 
+    gameState.textContent = `Select a move to start playing.`
+
     let playerScore = 0;
     let computerScore = 0;
 
