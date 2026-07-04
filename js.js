@@ -6,7 +6,6 @@ function getComputerChoice(cChoice){
 
 }
 
-
 function playGame(){ 
     function playRound(playerChoice, computerChoice){ 
         if (playerChoice.toLowerCase() === "rock" && computerChoice === "scissors" ||
@@ -81,10 +80,10 @@ const gameState = document.createElement("div");
 const currentScore = document.createElement("div");
 
 
-document.body.appendChild(buttonContainer);
 document.body.appendChild(stateContainer);
 stateContainer.appendChild(gameState);
 stateContainer.appendChild(currentScore);
+document.body.appendChild(buttonContainer);
 buttonContainer.appendChild(rock);
 buttonContainer.appendChild(paper);
 buttonContainer.appendChild(scissors);
