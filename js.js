@@ -76,13 +76,15 @@ const buttonContainer = document.createElement("div");
 const rock = document.createElement("button");
 const paper = document.createElement("button");
 const scissors = document.createElement("button");
-const gameState = document.createElement("div)");
+const stateContainer = document.createElement("div")
+const gameState = document.createElement("div");
 const currentScore = document.createElement("div");
 
 
 document.body.appendChild(buttonContainer);
-document.body.appendChild(gameState);
-document.body.appendChild(currentScore);
+document.body.appendChild(stateContainer);
+stateContainer.appendChild(gameState);
+stateContainer.appendChild(currentScore);
 buttonContainer.appendChild(rock);
 buttonContainer.appendChild(paper);
 buttonContainer.appendChild(scissors);
@@ -94,7 +96,9 @@ buttons.forEach(item => {
     item.classList.add("button");
 })
 
+
 buttonContainer.setAttribute("id", "buttonContainer");
+stateContainer.setAttribute("id", "stateContainer");
 gameState.setAttribute("id", "gameState");
 currentScore.setAttribute("id", "currentScore")
 rock.setAttribute("id", "rock");
