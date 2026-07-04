@@ -45,7 +45,7 @@ function playGame(){
         }
         else if (computerScore == 5) {
             console.log(`You lose ${playerScore} to ${computerScore}!`);
-            gameState.textContent = `You win ${playerScore} to ${computerScore}!`;
+            gameState.textContent = `You lose ${playerScore} to ${computerScore}!`;
             playerScore = 0;
             computerScore = 0;
         };
