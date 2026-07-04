@@ -46,7 +46,7 @@ button{
     border-radius: 8px;
     width: 400px;
     flex-wrap: wrap;
-    min-height: 200px;
+    min-height: 170px;
     filter:drop-shadow(rgb(85, 85, 85) 1rem 1rem 32px)
 
 
